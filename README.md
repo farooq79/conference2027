@@ -1,2 +1,2 @@
-# conference2027
-Official website for the upcoming International Academic Conference 2027, featuring conference information, calls for papers, important dates, committees, keynote speakers, registration, and program details.
+# UISET 2027
+Static GitHub Pages website. Nine primary navigation tabs. Conference arrangements are provisional. Upload the contents of this folder to the repository root, retaining the assets directory.
